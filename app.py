@@ -139,7 +139,7 @@ def grade_with_gemini(section_name: str, items: list[dict]) -> tuple[float, str]
         )
         preferred_model = os.environ.get("GEMINI_MODEL", GEMINI_MODEL).strip() or GEMINI_MODEL
         models_to_try = []
-        for m in [preferred_model, "gemini-3.5-flash", "gemini-2.5-flash"]:
+        for m in [preferred_model, "gemini-3.5-flash"]:
             if m and m not in models_to_try:
                 models_to_try.append(m)
 
